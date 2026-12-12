@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mazen El Batal</title>
+<meta name="claude:search" content="A simple link-in-bio page with three large buttons that open Mazen El Batal's Instagram, Facebook and TikTok profiles. Works like Linktree and is meant to be opened from a QR code on a phone. Dark navy background with bright colored buttons.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f3f1ec; --ink:#14213d; --muted:#5b6478; --card:#ffffff; --line:#d9d5cb;
+  --ig:#c13584; --fb:#1877f2; --tt:#0f0f12;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1730;--ink:#f4f1e8;--muted:#a3adc4;--card:#18234a;--line:#2a3766;--tt:#000}
+}
+:root[data-theme="dark"]{--bg:#0f1730;--ink:#f4f1e8;--muted:#a3adc4;--card:#18234a;--line:#2a3766;--tt:#000}
+html{height:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Cairo","Segoe UI",system-ui,sans-serif;display:flex;justify-content:center}
+main{width:100%;max-width:440px;padding:56px 22px 40px;display:flex;flex-direction:column;align-items:center}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:38px;font-weight:700}
+h1{margin:18px 0 4px;font-size:28px;font-weight:700;letter-spacing:.2px}
+p{margin:0 0 32px;color:var(--muted);font-size:16px}
+nav{width:100%;display:flex;flex-direction:column;gap:14px}
+a.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;color:#fff;text-decoration:none;font-size:18px;font-weight:600;min-height:64px;transition:transform .15s}
+a.btn:active{transform:scale(.98)}
+a.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a.btn svg{width:28px;height:28px;flex:none;fill:#fff}
+.ig{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af)}
+.fb{background:var(--fb)}
+.tt{background:var(--tt);box-shadow:inset 0 0 0 2px #25f4ee33}
+</style>
+</head>
+<body>
+<main>
+  <div class="avatar" aria-hidden="true">M</div>
+  <h1>Mazen El Batal</h1>
+  <p>Follow me on social media</p>
+  <nav>
+    <a class="btn ig" href="https://www.instagram.com/mazenn_elbatal" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.2 5.8a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></svg>
+      Instagram
+    </a>
+    <a class="btn fb" href="https://www.facebook.com/share/1CvuEFsvwm/?mibextid=wwXIfr" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8A20 20 0 0 0 14.6 3.7c-2.6 0-4.4 1.6-4.4 4.5v2.3H7.3v3.3h2.9V22h3.3z"/></svg>
+      Facebook
+    </a>
+    <a class="btn tt" href="https://www.tiktok.com/@mazen_elbatal_" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.2 1.3V6.700a4.3 4.3 0 0 1-4.200-4.700z"/></svg>
+      TikTok
+    </a>
+  </nav>
+</main>
+</body>
+</html>
